@@ -1,0 +1,42 @@
+{
+ "run": {
+  "started": "2026-12-18T10:07:50+00:00",
+  "finished": "2026-12-18T10:07:50+00:00",
+  "seconds": 0.4,
+  "pending_left": 19,
+  "min_confidence": 60.0,
+  "this_run": {
+   "done": 1,
+   "review": 0,
+   "failed": 0,
+   "skipped": 0
+  }
+ },
+ "totals": {
+  "grs": 1,
+  "ok": 1,
+  "review": 0,
+  "failed": 0,
+  "quarantined": 0,
+  "in_index": 1,
+  "needs_attention": []
+ },
+ "build": {
+  "status": "skipped",
+  "reason": "nothing new or changed"
+ },
+ "grs": {
+  "201801011619226708": {
+   "status": "ok",
+   "route": "ocr",
+   "pages": 2,
+   "mean_confidence": 90.9,
+   "attempts": 0,
+   "error": null,
+   "reason": null,
+   "in_index": true,
+   "pdf_missing": false,
+   "time": "2026-12-18T10:07:50+00:00"
+  }
+ }
+}
