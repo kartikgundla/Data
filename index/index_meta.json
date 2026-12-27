@@ -1,8 +1,0 @@
-{
- "embedder": "intfloat/multilingual-e5-base",
- "dim": 768,
- "n_chunks": 232,
- "n_grs": 20,
- "faiss": true,
- "built_at": "2026-12-14T15:06:34+00:00"
-}
